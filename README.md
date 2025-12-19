@@ -1,2 +1,1 @@
-# servidor1
-minecraft
+
